@@ -1,0 +1,17 @@
+{
+  "records": {
+    "easy": [
+      {
+        "time": 363.6,
+        "gold": 1237,
+        "date": "2026-11-11"
+      }
+    ]
+  },
+  "settings": {
+    "sfx": 1.0,
+    "music": 1.0,
+    "fullscreen": 1.0
+  },
+  "keys": {}
+}
